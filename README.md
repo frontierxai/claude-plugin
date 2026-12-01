@@ -159,6 +159,9 @@ per environment, so your connection may list fewer than the table below.
 | `confirm_crm_mapping` | Confirm one proposed CRM field mapping and set who may write through it (admins only). | Your organisation |
 | `set_crm_mapping` | Record your own mapping of an Arcla concept to a field of your connected CRM (admins only). | Your organisation |
 | `retire_crm_mapping` | Retire one CRM field mapping so it is no longer used (admins only). | Your organisation |
+| `list_automation_notes` | See what Arcla has learned about how your team works, for updating your CRM after a call (admins only). | Your organisation |
+| `add_automation_note` | Add one line about how your team works for Arcla to follow when it updates your CRM (admins only). | Your organisation |
+| `remove_automation_note` | Remove one line Arcla follows when it updates your CRM, or turn down one it suggested (admins only). | Your organisation |
 | `set_crm_company_login_writes` | Let members without their own CRM login make allowed changes through the company's connection (admins only, HubSpot). | Your organisation |
 | `get_crm_call_note_brief` | Read your team's brief for the note Arcla adds to the CRM after a call (admins only). | Your organisation |
 | `set_crm_call_note_brief` | Say what else the note Arcla adds to the CRM after a call should pull out (admins only). | Your organisation |
