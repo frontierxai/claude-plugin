@@ -159,9 +159,15 @@ per environment, so your connection may list fewer than the table below.
 | `confirm_crm_mapping` | Confirm one proposed CRM field mapping and set who may write through it (admins only). | Your organisation |
 | `set_crm_mapping` | Record your own mapping of an Arcla concept to a field of your connected CRM (admins only). | Your organisation |
 | `retire_crm_mapping` | Retire one CRM field mapping so it is no longer used (admins only). | Your organisation |
+| `draft_mapping_proposal` | Have Arcla draft what one CRM field is for and the question it asks each call, to take or turn down (admins only). | Your organisation |
+| `ask_mapping_change` | Tell Arcla in one sentence what to change for one CRM field, and get its rewrite to take or turn down (admins only). | Your organisation |
+| `take_mapping_proposal` | Take Arcla's draft of one CRM field's meaning and question, as written or reworded (admins only). | Your organisation |
+| `dismiss_mapping_proposal` | Turn down Arcla's draft of one CRM field's meaning and question (admins only). | Your organisation |
 | `list_automation_notes` | See what Arcla has learned about how your team works, for updating your CRM after a call (admins only). | Your organisation |
 | `add_automation_note` | Add one line about how your team works for Arcla to follow when it updates your CRM (admins only). | Your organisation |
 | `remove_automation_note` | Remove one line Arcla follows when it updates your CRM, or turn down one it suggested (admins only). | Your organisation |
+| `agree_automation_note` | Agree to one line Arcla suggested about how your team works, so it follows it from the next call (admins only). | Your organisation |
+| `ask_team_note` | Tell Arcla in one sentence how your team works, and get the line it would follow as a suggestion (admins only). | Your organisation |
 | `set_crm_company_login_writes` | Let members without their own CRM login make allowed changes through the company's connection (admins only, HubSpot). | Your organisation |
 | `get_crm_call_note_brief` | Read your team's brief for the note Arcla adds to the CRM after a call (admins only). | Your organisation |
 | `set_crm_call_note_brief` | Say what else the note Arcla adds to the CRM after a call should pull out (admins only). | Your organisation |
