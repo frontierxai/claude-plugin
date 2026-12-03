@@ -180,6 +180,8 @@ per environment, so your connection may list fewer than the table below.
 | `mark_follow_up_email_sent` | Record that you sent the follow-up email for one of your calls. Arcla never sends it. | Your calls |
 | `get_prep_sheet` | Read the prep sheet Arcla wrote for one of your meetings. | Your calls |
 | `list_follow_ups` | See which of your calls still have CRM updates or a follow-up email waiting. | Your calls |
+| `find_earlier_calls` | See which of your earlier calls with a meeting's guests are in your call recorder but not yet in Arcla: dates only. | Your calls |
+| `bring_in_calls` | Bring earlier calls from your call recorder into Arcla, once you approve. | Your calls |
 
 <!-- mcp-tools:end -->
 
