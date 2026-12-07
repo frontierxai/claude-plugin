@@ -93,16 +93,11 @@ per environment, so your connection may list fewer than the table below.
 | `list_calendar_events` | See the meetings on your connected calendar, and who is invited to them. | Your calendar |
 | `plan_call` | Plan a call Arcla will help with, from a calendar meeting or just a title, so it shows on your prep screen. | Your calls |
 | `search_knowledge` | Search or browse your team's knowledge base: documents, facts, answers, competitors and objection handling. | Your organisation |
-| `update_call_notes` | Add to, or rewrite, the prep notes for one of your calls. | Your calls |
-| `edit_call_notes` | Change, remove or add individual lines in the prep notes for one of your calls. | Your calls |
-| `set_call_outline` | Write the outline you will follow during an upcoming call. | Your calls |
 | `get_knowledge` | Read one document, fact, answer, competitor or objection from your knowledge base. | Your organisation |
 | `get_outlines` | See your team's call outlines, or read one: its steps, objectives, coaching notes and plays. | Your organisation |
-| `edit_outline` | Change one of your team's call outlines, a part at a time. Admins only. | Your organisation |
-| `create_outline` | Make a new call outline for your team, as a draft. Admins only. | Your organisation |
-| `update_call` | Change the title, time or attendees of one of your upcoming calls, or record what we know about the prospect. | Your calls |
+| `save_outline` | Make a new call outline for your team, as a draft, or change one a part at a time. Admins only. | Your organisation |
+| `update_call` | Change one of your calls: its title, time or attendees, its outline, its objectives or its notes. | Your calls |
 | `delete_call` | Remove one of your calls that has not started yet. | Your calls |
-| `assign_call_outline` | Pick one of your team's call outlines for an upcoming call. | Your calls |
 | `create_competitor` | Add a competitor to your team's list (admins only). | Your organisation |
 | `update_competitor` | Change a competitor's name, website or notes (admins only). | Your organisation |
 | `delete_competitor` | Remove a competitor from your team's list (admins only). | Your organisation |
@@ -119,10 +114,7 @@ per environment, so your connection may list fewer than the table below.
 | `restore_knowledge_item` | Bring back a removed FAQ, fact or document (admins only). | Your organisation |
 | `set_knowledge_visibility` | Put an FAQ or a fact on calls, or take it off them (admins only). | Your organisation |
 | `set_vocabulary_status` | Approve or dismiss a suggested transcription vocabulary term (admins only). | Your organisation |
-| `propose_knowledge_item` | Suggest an FAQ or fact for an admin to review before it is used. | Your organisation |
-| `propose_objection` | Suggest how to handle an objection, for an admin to review. | Your organisation |
-| `propose_competitor_point` | Suggest a competitor talking point, for an admin to review. | Your organisation |
-| `set_call_objectives` | Set what you need to come away from a call with. | Your calls |
+| `propose_knowledge` | Suggest an FAQ, a fact, an objection answer or a competitor talking point, for an admin to review before it is used. | Your organisation |
 | `whoami` | Show who you are signed in as and which organisation you act in. | Your calls |
 | `export_knowledge` | Export your whole knowledge base, drafts included, for copying (admins only). | Your organisation |
 | `apply_knowledge_batch` | Apply a copied set of knowledge base items, with a dry run first (admins only). | Your organisation |
