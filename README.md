@@ -88,36 +88,26 @@ per environment, so your connection may list fewer than the table below.
 
 | Tool | What it does | Reaches |
 |---|---|---|
-| `list_calls` | Find your calls — upcoming, live or already finished. | Your calls |
-| `get_call` | Look up one of your calls, including the prep notes you see. | Your calls |
+| `find_calls` | Find your calls, and your team's earlier calls with the same people: summaries and objectives only. | Your organisation |
+| `get_call` | Look up one of your calls: what was said, your notes, objectives, outline, to-dos, follow-up email and prep sheet. | Your calls |
 | `list_calendar_events` | See the meetings on your connected calendar, and who is invited to them. | Your calendar |
 | `plan_call` | Plan a call Arcla will help with, from a calendar meeting or just a title, so it shows on your prep screen. | Your calls |
-| `get_transcript` | Read back what was said on one of your calls, live or finished. | Your calls |
-| `search_knowledge` | Ask a question and get an answer from your team's knowledge base. | Your organisation |
+| `search_knowledge` | Search or browse your team's knowledge base: documents, facts, answers, competitors and objection handling. | Your organisation |
 | `update_call_notes` | Add to, or rewrite, the prep notes for one of your calls. | Your calls |
-| `get_call_notes` | Read the prep notes for one of your calls, one paragraph or bullet at a time. | Your calls |
 | `edit_call_notes` | Change, remove or add individual lines in the prep notes for one of your calls. | Your calls |
-| `get_call_outline` | Read the outline you follow during a call, and how far through it you got. | Your calls |
 | `set_call_outline` | Write the outline you will follow during an upcoming call. | Your calls |
-| `list_knowledge` | Browse what is in your team's knowledge base, and where each item came from. | Your organisation |
-| `get_knowledge_item` | Read one document, fact or answer from your knowledge base. | Your organisation |
-| `list_outlines` | See your team's call outlines. | Your organisation |
-| `list_related_calls` | See your team's earlier calls with the same people or company: summaries and objectives, never transcripts. | Your organisation |
-| `get_outline` | Read one call outline: its steps, objectives, coaching notes and plays. | Your organisation |
+| `get_knowledge` | Read one document, fact, answer, competitor or objection from your knowledge base. | Your organisation |
+| `get_outlines` | See your team's call outlines, or read one: its steps, objectives, coaching notes and plays. | Your organisation |
 | `edit_outline` | Change one of your team's call outlines, a part at a time. Admins only. | Your organisation |
 | `create_outline` | Make a new call outline for your team, as a draft. Admins only. | Your organisation |
 | `update_call` | Change the title, time or attendees of one of your upcoming calls, or record what we know about the prospect. | Your calls |
 | `delete_call` | Remove one of your calls that has not started yet. | Your calls |
 | `assign_call_outline` | Pick one of your team's call outlines for an upcoming call. | Your calls |
-| `list_competitors` | See the competitors your team tracks. | Your organisation |
-| `get_competitor` | Read one competitor — its profile and the talking points against it. | Your organisation |
 | `create_competitor` | Add a competitor to your team's list (admins only). | Your organisation |
 | `update_competitor` | Change a competitor's name, website or notes (admins only). | Your organisation |
 | `delete_competitor` | Remove a competitor from your team's list (admins only). | Your organisation |
 | `set_competitor_intelligence` | Store researched background on a competitor for admins to read (admins only). | Your organisation |
 | `create_competitor_point` | Add a talking point against a competitor (admins only). | Your organisation |
-| `list_objections` | See your team's objection handling. | Your organisation |
-| `get_objection` | Read one objection and how to answer it. | Your organisation |
 | `create_objection` | Add an objection and how to answer it (admins only). | Your organisation |
 | `create_guidance` | Add a coaching note for reps (admins only). | Your organisation |
 | `update_assistance_entry` | Change a talking point or objection (admins only). | Your organisation |
@@ -132,7 +122,6 @@ per environment, so your connection may list fewer than the table below.
 | `propose_knowledge_item` | Suggest an FAQ or fact for an admin to review before it is used. | Your organisation |
 | `propose_objection` | Suggest how to handle an objection, for an admin to review. | Your organisation |
 | `propose_competitor_point` | Suggest a competitor talking point, for an admin to review. | Your organisation |
-| `get_call_objectives` | List what you need to come away from a call with. | Your calls |
 | `set_call_objectives` | Set what you need to come away from a call with. | Your calls |
 | `whoami` | Show who you are signed in as and which organisation you act in. | Your calls |
 | `export_knowledge` | Export your whole knowledge base, drafts included, for copying (admins only). | Your organisation |
@@ -173,14 +162,9 @@ per environment, so your connection may list fewer than the table below.
 | `set_crm_call_note_brief` | Say what else the note Arcla adds to the CRM after a call should pull out (admins only). | Your organisation |
 | `list_crm_decisions` | See the decisions Arcla's model made about how your connected CRM is set up, newest first (admins only). | Your organisation |
 | `report_crm_decisions` | Count the decisions Arcla's model made about your connected CRM by kind and week, with their cost (admins only). | Your organisation |
-| `list_call_field_values` | See the CRM field values Arcla took from one of your calls, and whether each is waiting or written. | Your calls |
 | `approve_field_value` | Approve one CRM field value Arcla took from a call and write it to your CRM (the call's owner or admins). | Your calls |
-| `get_follow_up_email` | Read the follow-up email Arcla drafted after one of your calls. | Your calls |
-| `get_call_todos` | Read what you said you would do after one of your calls. | Your calls |
 | `mark_follow_up_email_sent` | Record that you sent the follow-up email for one of your calls. Arcla never sends it. | Your calls |
-| `get_prep_sheet` | Read the prep sheet Arcla wrote for one of your meetings. | Your calls |
 | `list_follow_ups` | See which of your calls still have CRM updates or a follow-up email waiting. | Your calls |
-| `find_earlier_calls` | See which of your earlier calls with a meeting's guests are in your call recorder but not yet in Arcla: dates only. | Your calls |
 | `bring_in_calls` | Bring earlier calls from your call recorder into Arcla, once you approve. | Your calls |
 
 <!-- mcp-tools:end -->
