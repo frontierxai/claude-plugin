@@ -1,8 +1,9 @@
 # Arcla — Claude plugin
 
 Connect Claude to your Arcla calls and knowledge base. Claude can find and
-plan your calls, read their transcripts, prepare notes and outlines, and
-search and maintain your organization's knowledge base. Connecting is the
+plan your calls, read their transcripts, and prepare notes and outlines. It
+can also search your organization's knowledge base and suggest additions to
+it. Connecting is the
 URL and nothing else: Arcla runs its own OAuth authorization server, so
 there is no client id to be handed out of band and no API key to paste or
 store.
@@ -61,9 +62,9 @@ invoke.
   the CRM records it touched. Needs a CRM connection in your assistant
   (for example a HubSpot or Salesforce connector).
 - **Save this for the team** (`save-for-team`): turns something from a call
-  into an FAQ, an objection or a competitor point for your team. Members
-  propose it for an admin to approve; admins save it directly. Nothing is
-  saved until you have seen the exact text.
+  into an FAQ, an objection or a competitor point for your team. It goes to
+  your team's admins to approve before calls use it. Nothing is sent until
+  you have seen the exact text.
 
 The files under `plugin/skills/<skill-id>/SKILL.md` are **generated, never
 edited by hand**: each is the released text of the same skill the Arcla
@@ -80,11 +81,12 @@ colleagues' calls and transcripts are not reachable through this connection.
 The knowledge base, competitors, objections and call outlines are shared
 across the organization by design.
 
-Tools that change the knowledge base, competitors or objections need an org
-admin; members can propose additions instead. A few tools are switched on
-per environment, so your connection may list fewer than the table below.
+Members can propose additions to the knowledge base, competitors and
+objections for an admin to review. Making or changing a call outline needs an
+org admin. A few tools are switched on per environment, so your connection
+may list fewer than the table below.
 
-<!-- mcp-tools:start (generated from MCP_TOOLS; run `bun run --filter @frontierx/call-server docs:plugin-readme`) -->
+<!-- mcp-tools:start (generated from CUSTOMER_MCP_TOOLS; run `bun run --filter @frontierx/call-server docs:plugin-readme`) -->
 
 | Tool | What it does | Reaches |
 |---|---|---|
@@ -98,63 +100,7 @@ per environment, so your connection may list fewer than the table below.
 | `save_outline` | Make a new call outline for your team, as a draft, or change one a part at a time. Admins only. | Your organisation |
 | `update_call` | Change one of your calls: its title, time or attendees, its outline, its objectives or its notes. | Your calls |
 | `delete_call` | Remove one of your calls that has not started yet. | Your calls |
-| `create_competitor` | Add a competitor to your team's list (admins only). | Your organisation |
-| `update_competitor` | Change a competitor's name, website or notes (admins only). | Your organisation |
-| `delete_competitor` | Remove a competitor from your team's list (admins only). | Your organisation |
-| `set_competitor_intelligence` | Store researched background on a competitor for admins to read (admins only). | Your organisation |
-| `create_competitor_point` | Add a talking point against a competitor (admins only). | Your organisation |
-| `create_objection` | Add an objection and how to answer it (admins only). | Your organisation |
-| `create_guidance` | Add a coaching note for reps (admins only). | Your organisation |
-| `update_assistance_entry` | Change a talking point or objection (admins only). | Your organisation |
-| `delete_assistance_entry` | Remove a talking point or objection (admins only). | Your organisation |
-| `restore_assistance_entry` | Bring back a removed talking point or objection (admins only). | Your organisation |
-| `create_knowledge_item` | Add an FAQ or a fact to your knowledge base, live on calls straight away (admins only). | Your organisation |
-| `update_knowledge_item` | Change an FAQ or a fact in your knowledge base (admins only). | Your organisation |
-| `delete_knowledge_item` | Remove an FAQ, a fact, an uploaded document or a transcription vocabulary term from your knowledge base (admins only). | Your organisation |
-| `restore_knowledge_item` | Bring back a removed FAQ, fact or document (admins only). | Your organisation |
-| `set_knowledge_visibility` | Put an FAQ or a fact on calls, or take it off them (admins only). | Your organisation |
-| `set_vocabulary_status` | Approve or dismiss a suggested transcription vocabulary term (admins only). | Your organisation |
 | `propose_knowledge` | Suggest an FAQ, a fact, an objection answer or a competitor talking point, for an admin to review before it is used. | Your organisation |
-| `whoami` | Show who you are signed in as and which organisation you act in. | Your calls |
-| `export_knowledge` | Export your whole knowledge base, drafts included, for copying (admins only). | Your organisation |
-| `apply_knowledge_batch` | Apply a copied set of knowledge base items, with a dry run first (admins only). | Your organisation |
-| `get_org_overview` | Read the organisation's approved company overview (admins only). | Your organisation |
-| `set_org_overview` | Replace the organisation's approved company overview, with a dry run first (admins only). | Your organisation |
-| `export_document_file` | Get a download link and the extracted text for one uploaded document, for copying it (admins only). | Your organisation |
-| `import_document_file` | Copy an uploaded document into your knowledge base, file and all (admins only). | Your organisation |
-| `start_website_crawl` | Start a crawl of a website for your organisation (admins only). | Your organisation |
-| `delete_crawled_site` | Delete a crawled website and its pages from your organisation (admins only). | Your organisation |
-| `list_crm_writes` | See the changes Arcla made in your connected CRM, newest first (admins only). | Your organisation |
-| `undo_crm_write` | Put one change Arcla made in your connected CRM back to what it was (admins only). | Your organisation |
-| `sync_crm_fields` | Refresh Arcla's record of your connected CRM's custom fields and dropdown options (admins only). | Your organisation |
-| `survey_crm_connector` | Record how your team uses your connected CRM: fields filled, stages and lists, as counts only (admins only). | Your organisation |
-| `list_crm_fields` | See the custom fields and dropdown options Arcla knows of in your connected CRM (admins only). | Your organisation |
-| `list_crm_facts` | See what Arcla has learned about how your connected CRM is used (admins only). | Your organisation |
-| `retire_crm_fact` | Retire one thing Arcla learned about your connected CRM so it is no longer used (admins only). | Your organisation |
-| `propose_crm_profile` | Draft how your team uses your connected CRM, as facts and a field mapping for an admin to confirm (admins only). | Your organisation |
-| `measure_crm_profile` | See how much Arcla has on record about your connected CRM, as counts only (admins only). | Your organisation |
-| `crm_go_live_check` | Check an org's after-call CRM setup before it goes live: switches, mappings and recent calls (Arcla staff only). | Your organisation |
-| `crm_dry_run_call` | Replay one call through the after-call CRM automations, writing nothing (Arcla staff only). | Your organisation |
-| `confirm_crm_fact` | Confirm one proposed fact about how your connected CRM is used (admins only). | Your organisation |
-| `list_crm_mappings` | See which of your connected CRM's fields hold deal stage, value, close date and the rest (admins only). | Your organisation |
-| `confirm_crm_mapping` | Confirm one proposed CRM field mapping and set who may write through it (admins only). | Your organisation |
-| `set_crm_mapping` | Record your own mapping of an Arcla concept to a field of your connected CRM (admins only). | Your organisation |
-| `retire_crm_mapping` | Retire one CRM field mapping so it is no longer used (admins only). | Your organisation |
-| `draft_mapping_proposal` | Have Arcla draft what one CRM field is for and the question it asks each call, to take or turn down (admins only). | Your organisation |
-| `ask_mapping_change` | Tell Arcla in one sentence what to change for one CRM field, and get its rewrite to take or turn down (admins only). | Your organisation |
-| `take_mapping_proposal` | Take Arcla's draft of one CRM field's meaning and question, as written or reworded (admins only). | Your organisation |
-| `dismiss_mapping_proposal` | Turn down Arcla's draft of one CRM field's meaning and question (admins only). | Your organisation |
-| `list_automation_notes` | See what Arcla has learned about how your team works, for updating your CRM after a call (admins only). | Your organisation |
-| `add_automation_note` | Add one line about how your team works for Arcla to follow when it updates your CRM (admins only). | Your organisation |
-| `remove_automation_note` | Remove one line Arcla follows when it updates your CRM, or turn down one it suggested (admins only). | Your organisation |
-| `agree_automation_note` | Agree to one line Arcla suggested about how your team works, so it follows it from the next call (admins only). | Your organisation |
-| `ask_team_note` | Tell Arcla in one sentence how your team works, and get the line it would follow as a suggestion (admins only). | Your organisation |
-| `set_crm_company_login_writes` | Let members without their own CRM login make allowed changes through the company's connection (admins only, HubSpot). | Your organisation |
-| `get_crm_call_note_brief` | Read your team's brief for the note Arcla adds to the CRM after a call (admins only). | Your organisation |
-| `set_crm_call_note_brief` | Say what else the note Arcla adds to the CRM after a call should pull out (admins only). | Your organisation |
-| `list_crm_decisions` | See the decisions Arcla's model made about how your connected CRM is set up, newest first (admins only). | Your organisation |
-| `report_crm_decisions` | Count the decisions Arcla's model made about your connected CRM by kind and week, with their cost (admins only). | Your organisation |
-| `approve_field_value` | Approve one CRM field value Arcla took from a call and write it to your CRM (the call's owner or admins). | Your calls |
 | `mark_follow_up_email_sent` | Record that you sent the follow-up email for one of your calls. Arcla never sends it. | Your calls |
 | `list_follow_ups` | See which of your calls still have CRM updates or a follow-up email waiting. | Your calls |
 | `bring_in_calls` | Bring earlier calls from your call recorder into Arcla, once you approve. | Your calls |
