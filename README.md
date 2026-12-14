@@ -65,6 +65,25 @@ invoke.
   into an FAQ, an objection or a competitor point for your team. It goes to
   your team's admins to approve before calls use it. Nothing is sent until
   you have seen the exact text.
+- **What do I owe people?** (`follow-ups`): what your recent calls still
+  have waiting (drafted follow-up emails, CRM updates, what you said you
+  would do), then one call at a time. It marks an email sent only once you
+  say it went out.
+- **What's coming up?** (`week-ahead`): your coming meetings by day, which
+  are set up in Arcla and have a prep sheet, and help getting any of them
+  ready.
+- **What's our history with them?** (`account-history`): what a company or
+  person has said and agreed across your team's calls with them, or the
+  answer to one question about it.
+- **What's our answer?** (`knowledge-answer`): the team's own answer to a
+  buyer's question, an objection or a competitor point, with its source.
+- **Make a team outline** (`team-outline`): drafts an outline for one kind
+  of call from your own points, saved as a draft after you have seen it. A
+  team admin saves it.
+
+Skills your team wrote in Arcla, and your own personal ones, are not in the
+plugin: Claude gets those from the Arcla connector itself, as prompts or,
+where Claude supports it, as skills.
 
 The files under `plugin/skills/<skill-id>/SKILL.md` are **generated, never
 edited by hand**: each is the released text of the same skill the Arcla
