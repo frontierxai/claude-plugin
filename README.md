@@ -65,6 +65,9 @@ invoke.
   into an FAQ, an objection or a competitor point for your team. It goes to
   your team's admins to approve before calls use it. Nothing is sent until
   you have seen the exact text.
+- **Research this person or company** (`research`): who someone is and how
+  they fit, from what is on record first and then the web, in a few
+  sentences that each name their source.
 - **What do I owe people?** (`follow-ups`): what your recent calls still
   have waiting (drafted follow-up emails, CRM updates, what you said you
   would do), then one call at a time. It marks an email sent only once you
